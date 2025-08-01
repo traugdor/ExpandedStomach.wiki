@@ -1,0 +1,28 @@
+# Gameplay Tips
+> Eating beyond your normal satiety will store food in your expanded stomach
+
+This will allow the player to go a longer period of time without having to eat. This also allows the player to clean up food bowls that have just a little bit left in them or a slice of pie that has a fraction of a serving left over.
+
+> Your expanded stomach will slowly transfer nutrients to your normal satiety
+
+Once you fill your normal satiety bar, any additional food you eat will still give you nutrition, but at a smaller rate. Easy mode allows for the strongest nutrition transfer and hard mode allows for the least amount of transfer.
+
+> Overeating regularly will increase your stomach size over time
+
+The larger your stomach gets, the more you can eat before the game starts calculating if you should get fat or not.
+
+> Excessive eating leads to fat gain, which can slow your movement speed
+
+Beware eating too much too often! Just like in real life, you can eat yourself into immobility!
+
+> Your tolerance to cold weather will increase in proportion to your fat level
+
+Getting fat doesn't have to be all bad... if you find that you're struggling to stay warm in the winters, consider intentionally putting on a little extra weight to help insulate yourself from the cold!
+
+> Maintain a balanced diet to optimize nutrition and minimize negative effects
+
+Packing away every berry and scrap of meat in sight isn't the best way to live. Make sure you continue to eat balanced meals or you will start to notice that some of the nutrition bars will start to shrink...
+
+> Keep satiety below 1000 to diet and shed unwanted weight (may take some time)
+
+This wouldn't be a proper food-management mod without a way to shed some of that unwanted weight. As long as the player keeps their satiety below 1000 and **never** eats enough to fill the expanded stomach, the game will start to consider the player on a diet and will start calculating weight loss instead of gains! Just don't diet too hard if you still want to keep your expanded stomach. Not using it will also cause it to shrink!
