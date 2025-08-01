@@ -1,8 +1,10 @@
-Welcome to the ExpandedStomach wiki!
+Welcome to the Expanded Stomach wiki!
 
-This page will help you understand the config file options.
+This wiki will help you understand in better detail how this mod works.
 
-## File: `expandedstomachServer.json`
-
-### hardcoreDeath -- true, false
-If set to `true`, this option will force the player to lose at most half of their built-up stomach capacity upon death. Minimum stomach capacity of 500 will be enforced.
+Pages:
+1. [[Features]]
+2. [[Installation]]
+3. [[Configuration]]
+4. [[Commands]]
+5. [[Gameplay tips]]
