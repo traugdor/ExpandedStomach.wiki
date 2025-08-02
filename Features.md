@@ -38,6 +38,8 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
 
 <img width="269" height="306" alt="{A7C91056-6878-4B39-8AB2-54FBBEF536D0}" src="https://github.com/user-attachments/assets/d8dd4dd4-5334-4584-ab49-5fa01864812e" />
 
+As a side note, the extent to which a player overeats is known as "strain". Frequently overeating will induce high levels of strain, pushing stomach growth while accumulating penalties at a faster rate.
+
 ## Configurable difficulty
 Expanded Stomach comes with a configuration file with several default values built in. Most are pretty self-explanatory but are discussed individually on the Config File page. One configuration is the difficulty of the mod. `easy` mode allows the player to experience roughly double the stomach size increases they normally would with a 25% reduced chance for weight gains and a 25% increased chance for weight losses. `hard` mode allows the player to experience roughly half the stomach size increase they normally would with a 25% increased chance for weight gains and a 25% reduced chance for weight losses.
 
