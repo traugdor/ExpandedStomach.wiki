@@ -9,7 +9,7 @@ Eating more than the normal Seraph does not come without some repercussions. Ove
 * Loss of speed and agility through weight gain
 
 ## Stomach Size
-Eating more than the normal Seraph, however, *does* come with some benefits! Overeating on a regular (but controlled) basis allows your stomach to train itself and tune itself to your eating habits. It does this by expanding in size to match the amount of food you normally eat. This expansion is calculated over a 7-day rolling average that tracks if you overate, and by how much. The idea is that if you eat a LOT of food in one sitting and burn off those extra calories, you will eventually be rewarded with an oversized stomach that can hold even more! This will allow you to go even longer without eating at the cost of needing extra food to be completely filled. The amount that the stomach will expand or shrink is calculated as roughly the difference between the current stomach size and two times the 7-day average. On easier difficulties, this number is doubled and on harder difficulties, this number is halved.
+Eating more than the normal Seraph, however, *does* come with some benefits! Overeating on a regular (but controlled) basis allows your stomach to tune itself to your eating habits. It does this by growing to match the amount of food you normally eat. This expansion is calculated over a 7-day rolling average that tracks if you overate, and by how much. The idea is that if you eat a LOT of food in one sitting and burn off those extra calories, you will eventually be rewarded with an oversized stomach that can hold even more! This will allow you to go even longer without eating at the cost of needing extra food to be completely filled. The amount that the stomach will expand or shrink is calculated as roughly the difference between the current stomach size and two times the 7-day average. On easier difficulties, this number is doubled and on harder difficulties, this number is halved.
 
 ## 7-day Average System
 This 7-day average system has been mentioned twice now. Here is an explanation of how it works with a few examples:
@@ -42,7 +42,7 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
 Expanded Stomach comes with a configuration file with several default values built in. Most are pretty self-explanatory but are discussed individually on the Config File page. One configuration is the difficulty of the mod. `easy` mode allows the player to experience roughly double the stomach size increases they normally would with a 25% reduced chance for weight gains and a 25% increased chance for weight losses. `hard` mode allows the player to experience roughly half the stomach size increase they normally would with a 25% increased chance for weight gains and a 25% reduced chance for weight losses.
 
 ## Immersive messages
-Expanded Stomach delivers the player immersive messages to tell them a bit about what is going on instead of using multiple bars that might clutter the interface or conflict with a bar added by a different mod. These immersive messages can be toggled, and will trigger during the following events:
+Expanded Stomach delivers the player immersive messages to tell them a bit about what is going on instead of using multiple bars that might clutter the interface or conflict with status bars added by a different mod. These immersive messages can be toggled, and will trigger during the following events:
 1. Player's body fat percentage exceeds or falls below:  
   a. 25%  
   b. 50%  
@@ -53,10 +53,10 @@ Expanded Stomach delivers the player immersive messages to tell them a bit about
 7. Player's stomach size will shrink
 8. Player's stomach size is at the maximum (5500)
 9. Player eats an amount that fills the expanded stomach to a percentage of its maximum capacity:  
-  a. 0%  
-  b. 25%  
-  c. 50%  
-  d. 75%  
+  a. Between 0-25%  
+  b. Over 25%  
+  c. Over 50%  
+  d. Over 75%  
   e. 100%  
 
 These messages are configurable using the language JSON file found in the assets folder of the mod files.
@@ -65,6 +65,6 @@ These messages are configurable using the language JSON file found in the assets
 Expanded Stomach is tested and guaranteed to work with the following mods:
 1. XSkills
 2. Hydrate or Diedrate
-3. Tasshroom's Fat Mod
+3. Tasshroom's Bodyfat Mod
 4. Expanded Foods
 5. A Culinary Artillery
