@@ -1,7 +1,7 @@
 # Gameplay Tips
 > Eating beyond your normal satiety will store food in your expanded stomach
 
-Eating extra will allow the player to go a longer before they need to eat again. This also allows the player to clean up food bowls that have just a little bit left in them, finish that last bite of pie, or have a quick snack to free up inventory space.
+Eating extra will allow the player to go longer before they need to eat again. This also allows the player to clean up food bowls that have just a little bit left in them, finish that last bite of pie, or have a quick snack to free up inventory space.
 
 > Your expanded stomach will slowly transfer nutrients to your normal satiety
 
