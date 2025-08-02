@@ -1,11 +1,11 @@
 # Gameplay Tips
 > Eating beyond your normal satiety will store food in your expanded stomach
 
-Eating extra will allow the player to go a longer period of time without having to eat. This also allows the player to clean up food bowls that have just a little bit left in them, finish that last bite of pie, or have a quick snack to free up inventory space.
+Eating extra will allow the player to go a longer before they need to eat again. This also allows the player to clean up food bowls that have just a little bit left in them, finish that last bite of pie, or have a quick snack to free up inventory space.
 
 > Your expanded stomach will slowly transfer nutrients to your normal satiety
 
-Once you fill your normal satiety bar, any additional food you eat will still give you nutrition, but at a smaller rate. Easy mode allows for the strongest nutrition transfer and hard mode allows for the least amount of transfer. Similar to vanilla, eating food when your stomach is completely full will give no nutrition.
+Once you fill your normal satiety bar, any additional food you eat will still give you nutrition, but at a lower rate. Easy mode allows for the most bonus nutrition and hard mode allows for the least. Similar to vanilla, continuing to eat when your stomach is completely full will give no nutrition.
 
 > Overeating regularly will increase your stomach size over time
 
