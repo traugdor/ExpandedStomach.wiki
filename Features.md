@@ -38,6 +38,7 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
 
 <img width="269" height="306" alt="{A7C91056-6878-4B39-8AB2-54FBBEF536D0}" src="https://github.com/user-attachments/assets/d8dd4dd4-5334-4584-ab49-5fa01864812e" />
 
+In this case, stomach growth is fairly slow, but comes with relatively few, if any, drawbacks. Since the player is only eating what they need to(not completely stuffing themselves), when they're actually hungry(1000 satiety or below), any strain that's acquired has a chance to wear off. The result is a very low strain number, if there's any strain at all, which means a very low risk of acquiring drawbacks.
 
 ## Configurable difficulty
 Expanded Stomach comes with a configuration file with several default values built in. Most are pretty self-explanatory but are discussed individually on the Config File page. One configuration is the difficulty of the mod. `easy` mode allows the player to experience roughly double the stomach size increases they normally would with a 25% reduced chance for weight gains and a 25% increased chance for weight losses. `hard` mode allows the player to experience roughly half the stomach size increase they normally would with a 25% increased chance for weight gains and a 25% reduced chance for weight losses.
