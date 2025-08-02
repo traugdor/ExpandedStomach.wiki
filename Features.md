@@ -29,7 +29,7 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
   &nbsp;  
   Because 200 is less than the initial 500, we do not shrink the stomach size to match.  
 2. Scenario:
-  The player has been playing for a while. For the last 7 days, the player has completely filled their expanded stomach. The rolling 7-day average will be recalculated every day, using the following graphic. Because of the way the rolling 7-day average accounts for the previous 6 days average, it takes a full 7 days for the stomach to grow in size. Keep in mind that while this is the fastest way for the stomach to grow, it's also the fastest way to acquire negative effects since the strain will be very high as well.
+  The player has been playing for a while. For the last 7 days, the player has completely filled their expanded stomach. The rolling 7-day average will be recalculated every day, using the following graphic. Because of the way the rolling 7-day average accounts for the previous 6 days average, it takes a full 7 days for the stomach to grow in size.
   
 <img width="269" height="266" alt="{4AF653E3-96D3-4647-8AC9-CDEE01EA600D}" src="https://github.com/user-attachments/assets/47894168-f6fd-46ac-aa84-dc6db9b40972" />
   
@@ -38,7 +38,7 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
 
 <img width="269" height="306" alt="{A7C91056-6878-4B39-8AB2-54FBBEF536D0}" src="https://github.com/user-attachments/assets/d8dd4dd4-5334-4584-ab49-5fa01864812e" />
 
-In this case, stomach growth is fairly slow, but comes with relatively few, if any, drawbacks. Since the player is only eating what they need (and not completely stuffing themselves), when they're actually hungry (1000 satiety or below), the strain that is acquired will be relatively low and have a chance to wear off entirely before the next meal. The result is a very low strain number, if there's any strain at all, which means a very low risk of acquiring drawbacks.
+In this case, stomach growth is fairly slow, but comes with relatively few, if any, drawbacks. Since the player is only eating what they need (and not completely stuffing themselves), when they're actually hungry (1000 satiety or below), the strain that is acquired will be relatively low and have a chance to wear off entirely before the next meal.
 
 ## Configurable difficulty
 Expanded Stomach comes with a configuration file with several default values built in. Most are pretty self-explanatory but are discussed individually on the Config File page. One configuration is the difficulty of the mod: `easy` mode allows the player to experience roughly double the stomach size increases they normally would with a 25% reduced chance for weight gains and a 25% increased chance for weight losses; `hard` mode allows the player to experience roughly half the stomach size increase they normally would with a 25% increased chance for weight gains and a 25% reduced chance for weight losses.
