@@ -15,7 +15,7 @@ Eating more than the normal Seraph, however, *does* come with some benefits! Ove
 This 7-day average system has been mentioned twice now. Here is an explanation of how it works with a few examples:
 
 1. Scenario:
-  The player has just started the game. They have 500 extra satiety to work with in the expanded stomach. They get down to 730 normal satiety and eat a bowl of stew that is worth 1080 satiety points. 1080 - 730 = 350 satiety left in the bowl. Instead of having a fraction of a serving left in the bowl, the player can then try to eat again and will consume the remaining 350 satiety into the expanded stomach. This will raise the max capacity used for the day to 350. However because 350 is less than 90% of the max capacity, then this amount of food will not affect the probability of weight gain or loss for the player. Because the previous 7 days are filled with zeros (from having not eaten anything because the game ***literally just started***), the new average is calculated as ((previous average x 6) + maximum capacity used that day) / 7.  
+  The player has just started the game. They have 500 extra satiety to work with in the expanded stomach. They get down to 730 normal satiety and eat a bowl of stew that is worth 1080 satiety points. 1080 - 730 = 350 satiety left in the bowl. Instead of having a fraction of a serving left in the bowl, the player can then try to eat again and will consume the remaining 350 satiety into the expanded stomach. This will raise the max capacity used for the day to 350. Because 350 is more than 50% of the max capacity, this amount of food will increase strain but not by a significant amount, so the chances of building negative effects is very low(the game just started, so the player hasn't had enough time to develop bad habits). The new average is calculated as ((previous average x 6) + maximum capacity used that day) / 7.  
   ((0 x 6) + 350) / 7 = ?  
   (0 + 350) / 7 = ?  
   350 / 7 = 50
@@ -29,7 +29,7 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
   &nbsp;  
   Because 200 is less than the initial 500, we do not shrink the stomach size to match.  
 2. Scenario:
-  The player has been playing for a while. For the last 7 days, the player has maxed the capacity of their expanded stomach. The rolling 7-day average will be recalculated every day, using the following graphic. It is easy to see that because of the way the rolling 7-day average takes into account the previous 6 days average, it takes a full 7 days for the stomach to grow in size.
+  The player has been playing for a while. For the last 7 days, the player has maxed the capacity of their expanded stomach. The rolling 7-day average will be recalculated every day, using the following graphic. It is easy to see that because of the way the rolling 7-day average takes into account the previous 6 days average, it takes a full 7 days for the stomach to grow in size. Keep in mind that while this is the fastest way for the stomach to grow, it's also the fastest way to acquire negative effects since the strain will be very high as well.
   
 <img width="269" height="266" alt="{4AF653E3-96D3-4647-8AC9-CDEE01EA600D}" src="https://github.com/user-attachments/assets/47894168-f6fd-46ac-aa84-dc6db9b40972" />
   
