@@ -71,3 +71,4 @@ Expanded Stomach is tested and guaranteed to work with the following mods:
 3. Tasshroom's Bodyfat Mod
 4. Expanded Foods
 5. A Culinary Artillery
+6. Brain Freeze
