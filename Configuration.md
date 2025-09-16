@@ -14,3 +14,6 @@ Setting | Description | Default
 `difficulty` | Overall difficulty setting (easy, normal, or hard) | normal
 `immersiveMessages` | Enable or disable immersive message notifications | true
 `debugMode` | Enable or disable debug mode | false
+`bar` | Enable/disable hunger bar. Enabling disables messages. | true
+`audoHideHungerBar` | Bar hides when Expanded Stomach is empty | true
+`barVerticalOffset` | Manually adjust vertical position of bar relative to other bars. | 0.0
