@@ -72,3 +72,6 @@ Expanded Stomach is tested and guaranteed to work with the following mods:
 4. Expanded Foods
 5. A Culinary Artillery
 6. Brain Freeze
+
+Expanded Stomach is **incompatible** with the following:
+1. Smooth Digestion
