@@ -1,3 +1,1 @@
-Download Expanded Stomach today!
-
-- [Expanded Stomach on the Vintage Story ModDB](https://mods.vintagestory.at/expandedstomach)
+Download Expanded Stomach today! Only on the [Vintage Story ModDB](https://mods.vintagestory.at/expandedstomach)!
