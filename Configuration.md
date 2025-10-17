@@ -17,3 +17,6 @@ Setting | Description | Default
 `bar` | Enable/disable hunger bar. Enabling disables messages. | true
 `audoHideHungerBar` | Bar hides when Expanded Stomach is empty | true
 `barVerticalOffset` | Manually adjust vertical position of bar relative to other bars. | 0.0
+`overStuffedTimeDelay` | Delay in milliseconds before the movement speed debuff from being overstuffed starts to fade. | 60000
+`overStuffedThreshold` | Percentage of stomach saturation needed to be overstuffed. | 0.9
+
