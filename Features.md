@@ -10,8 +10,10 @@ Eating more than the normal Seraph does not come without some repercussions. Ove
 
 The value of the internal `strain` number accumulates when the player is over 50% capacity in their stomach and only decreases when the player keeps less than 1000 satiety in their normal satiety meter. This translates to roughly 66.6% in the base game and 33.3% with Xskills installed (only if the player takes the Huge Stomach perk). When the `strain` value starts to decrease, the probability of reducing negative effects is the inverse of the probability of the negative effects increasing.
 
-## Stomach Size
-Eating more than the normal Seraph, however, *does* come with some benefits! Overeating on a regular (but controlled) basis allows your stomach to tune itself to your eating habits. It does this by growing to match the amount of food you normally eat. This expansion is calculated over a 7-day rolling average that tracks if you overate, and by how much. The idea is that if you eat a LOT of food in one sitting and burn off those extra calories, you will eventually be rewarded with an oversized stomach that can hold even more! This will allow you to go even longer without eating at the cost of needing extra food to be completely filled. The amount that the stomach will expand or shrink is calculated as roughly the difference between the current stomach size and two times the 7-day average. On easier difficulties, this number is doubled and on harder difficulties, this number is halved. Another benefit of overeating is that as the player gains more fat, they also gain an increased cold resistance.
+Should the player eat to 90% of their stomach capacity or more, then they will incur a movement speed penalty to mimic real world expectations of a real person's movements being less agile with an over-full belly. This penalty will last for a minute or until the content of the stomach drops below 90%, whichever is last.
+
+## Benefits
+Eating more than the normal Seraph, however, *does* come with some benefits! Overeating on a regular (but controlled) basis allows your stomach to tune itself to your eating habits. It does this by growing to match the amount of food you normally eat. This expansion is calculated over a 7-day rolling average that tracks if you overate, and by how much. The idea is that if you eat a LOT of food in one sitting and burn off those extra calories, you will eventually be rewarded with an oversized stomach that can hold even more! This will allow you to go even longer without eating at the cost of needing extra food to be completely filled. The amount that the stomach will expand or shrink is calculated as roughly the difference between the current stomach size and two times the 7-day average. On easier difficulties, this number is doubled and on harder difficulties, this number is halved. This change is capped to 100 units to avoid the stomach size increases becoming exponential. Another benefit of overeating is that as the player gains more fat, they also gain an increased cold resistance.
 
 ## 7-day Average System
 This 7-day average system has been mentioned twice now. Here is an explanation of how it works with a few examples:
@@ -32,14 +34,10 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
   Because 200 is less than the initial 500, we do not shrink the stomach size to match.  
 
 2. Scenario:
-  The player has been playing for a while. For the last 7 days, the player has completely filled their expanded stomach. The rolling 7-day average will be recalculated every day, using the following graphic. Because of the way the rolling 7-day average accounts for the previous 6 days average, it takes a full 7 days for the stomach to grow.
-  
-<img width="269" height="266" alt="{4AF653E3-96D3-4647-8AC9-CDEE01EA600D}" src="https://github.com/user-attachments/assets/47894168-f6fd-46ac-aa84-dc6db9b40972" />
+  The player has been playing for a while. For the last 7 days, the player has completely filled their expanded stomach. The rolling 7-day average will be recalculated every day. Because of the way the rolling 7-day average accounts for the previous 6 days average, it takes a full 7 days for the stomach to grow.
   
 3. Scenario: 
-  The player has been playing for a while. For the last 14 days, they have been eating normally, just finishing meals, but never eating much more than they need. Here's an example of how the 7-day average would be calculated over the course of those days.
-
-<img width="269" height="306" alt="{A7C91056-6878-4B39-8AB2-54FBBEF536D0}" src="https://github.com/user-attachments/assets/d8dd4dd4-5334-4584-ab49-5fa01864812e" />
+  The player has been playing for a while. For the last 14 days, they have been eating normally, just finishing meals, but never eating much more than they need. The stomach size may grow or shrink in response to the 7-day average before eventually normalizing to a size that is comfortable for the user.
 
 ## Configurable difficulty
 Expanded Stomach comes with a configuration file with several default values built in. Most are pretty self-explanatory but are discussed individually on the Config File page. One configuration is the difficulty of the mod: `easy` mode allows the player to experience roughly double the stomach size increases they normally would with a 25% reduced chance for weight gains and a 25% increased chance for weight losses; `hard` mode allows the player to experience roughly half the stomach size increase they normally would with a 25% increased chance for weight gains and a 25% reduced chance for weight losses.
@@ -64,14 +62,21 @@ Expanded Stomach delivers the player immersive messages to tell them a bit about
 
 These messages are configurable using the language JSON file found in the assets folder of the mod files.
 
+## Toggle-able Expanded Stomach bar
+
+In lieu of the immersive messages mentioned above, the mod comes with a hunger bar that shows the exact levels of food in the expanded stomach. This bar can be toggled on or off in the client configuration which can be edited with a client-side command
+
 ## Mod Compatibility
 Expanded Stomach is tested and guaranteed to work with the following mods:
 1. XSkills
 2. Hydrate or Diedrate
-3. Tasshroom's Bodyfat Mod
-4. Expanded Foods
-5. A Culinary Artillery
-6. Brain Freeze
+3. Expanded Foods
+4. A Culinary Artillery
+5. Brain Freeze
+6. Slow Tox
+7. SleepNeed
+8. Vigor
+9. Body Heat Bar (and fix)
 
 Expanded Stomach is **incompatible** with the following:
-1. Smooth Digestion
+1. Smooth Digestion (outdated; no longer needed in Vintage Story versions 1.21.2 and beyond)
