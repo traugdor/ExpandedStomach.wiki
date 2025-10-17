@@ -15,6 +15,10 @@ The larger your stomach gets, the more you can eat before the game starts calcul
 
 Beware of eating too much, too often! Just like in real life, you can eat yourself into immobility!
 
+> Excessive eating temporarily penalizes movement speed
+
+For reasons similar to the above, eating too much in one sitting will make you feel sluggish for a while.
+
 > Your tolerance to cold weather will increase in proportion to your fat level
 
 Getting fat doesn't have to be all bad... If you find that you're struggling to stay warm in the winter, consider intentionally putting on a little extra weight to help insulate yourself from the cold!
