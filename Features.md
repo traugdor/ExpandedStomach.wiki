@@ -44,7 +44,7 @@ This 7-day average system has been mentioned twice now. Here is an explanation o
 Expanded Stomach comes with a configuration file with several default values built in. Most are pretty self-explanatory but are discussed individually on the Config File page. One configuration is the difficulty of the mod: `easy` mode allows the player to experience roughly double the stomach size increases they normally would with a 25% reduced chance for weight gains, a 25% increased chance for weight losses, and a limit of 200 for possible capacity change at the daily check; `hard` mode allows the player to experience roughly half the stomach size increase they normally would(so +-50 units rather than +-100) with a 25% increased chance for weight gains and a 25% reduced chance for weight losses.
 
 ## Immersive messages
-Expanded Stomach delivers the player immersive messages to tell them a bit about what is going on instead of using multiple bars that might clutter the interface or conflict with status bars added by a different mod. These immersive messages can be toggled, and will trigger during the following events:
+Expanded Stomach allows the player to choose to receive immersive messages instead to tell them a bit about what is going on instead of using multiple bars that might clutter the interface or conflict with status bars added by a different mod. These immersive messages can be toggled, and will trigger during the following events:
 1. Player's body fat percentage exceeds or falls below:  
   a. 25%  
   b. 50%  
@@ -62,6 +62,7 @@ Expanded Stomach delivers the player immersive messages to tell them a bit about
   e. 100%  
 
 These messages are configurable using the language JSON file found in the assets folder of the mod files.
+These messages will not appear if the bar is visible.
 
 ## Toggle-able Expanded Stomach bar
 
