@@ -64,6 +64,16 @@ Expanded Stomach allows the player to choose to receive immersive messages inste
 These messages are configurable using the language JSON file found in the assets folder of the mod files.
 These messages will not appear if the bar is visible.
 
+## Information HUD Fat Level readout
+Expanded Stomach will allow you to tell at a glance which players on a multiplayer server have the highest fat levels.
+
+Possible readouts and value thresholds:
+* Normal - 0% to 10% fat level
+* Slightly Overweight - 10% to 20% fat level
+* Overweight - 20% to 35% fat level
+* Fat - 35% to 75% fat level
+* Obese - Any value over 75% fat level
+
 ## Toggle-able Expanded Stomach bar
 
 In lieu of the immersive messages mentioned above, the mod comes with a hunger bar that shows the exact levels of food in the expanded stomach. This bar can be toggled on or off in the client configuration which can be edited with a client-side command
