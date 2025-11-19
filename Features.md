@@ -82,3 +82,6 @@ Expanded Stomach is tested and guaranteed to work with the following mods:
 
 Expanded Stomach is **incompatible** with the following:
 1. Smooth Digestion (outdated; no longer needed in Vintage Story versions 1.21.2 and beyond)
+
+Expanded Stomach is **designed for use** with the following:
+1. Hungry While Injured -- A utility mod that helps enforce the player's need for food to regenerate health. Normal hunger ticks will continue while the player is injured.
