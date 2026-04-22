@@ -36,3 +36,7 @@ This wouldn't be a proper food-management mod without a way to shed some of that
 If the player finds themselves needing to go a little longer between meals, they can burn some of their fat to avoid taking hunger damage. Be careful though! The avoided damage will be tracked, and if the player waits too long between meals they will take the accumulated damage at once before hunger damage starts ticking as normal. The player can burn 10% of their current fat level before this penalty kicks in, and will need to eat a good meal(1500/1500 satiety) before they can burn more fat.
 
 This can also be a good way to shed unwanted weight quickly, if the player is careful.
+
+> SlowTox Compatibility Feature: Fat level affects alcohol absorption
+
+Being on the heavier side will make one more resistant to getting drunk, at the cost of the drunken effects lingering longer once the alcohol does start to kick in. 
