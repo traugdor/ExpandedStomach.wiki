@@ -27,6 +27,12 @@ Getting fat doesn't have to be all bad... If you find that you're struggling to 
 
 Packing away every berry and scrap of meat in sight isn't the best way to live. Make sure you continue to eat balanced meals or you will start to notice that some of the nutrition bars will start to shrink...
 
-> Keep satiety below 1000 to diet and shed unwanted weight (may take some time)
+> Keep satiety below 1500 to diet and shed unwanted weight (may take some time)
 
-This wouldn't be a proper food-management mod without a way to shed some of that unwanted weight. As long as the player keeps their satiety below 1000 and **never** eats enough to fill the expanded stomach, the game will start to consider the player on a diet and will start calculating weight loss instead of gains! Just don't diet too hard if you still want to keep your expanded stomach--not using it will also cause it to shrink!
+This wouldn't be a proper food-management mod without a way to shed some of that unwanted weight. As long as the player keeps their satiety below 1500 and **never** eats enough to fill the expanded stomach, the game will start to consider the player on a diet and will start calculating weight loss instead of gains! Just don't diet too hard if you still want to keep your expanded stomach--not using it will also cause it to shrink!
+
+> Fat reserves can be used to avoid hunger damage...at a cost
+
+If the player finds themselves needing to go a little longer between meals, they can burn some of their fat to avoid taking hunger damage. Be careful though! The avoided damage will be tracked, and if the player waits too long between meals they will take the accumulated damage at once before hunger damage starts ticking as normal. The player can burn 10% of their current fat level before this penalty kicks in, and will need to eat a good meal(1500/1500 satiety) before they can burn more fat.
+
+This can also be a good way to shed unwanted weight quickly, if the player is careful.
